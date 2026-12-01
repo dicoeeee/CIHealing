@@ -137,7 +137,7 @@ output_dir: $output_dir
 - 补取 CI 日志/运行信息或核对平台身份：读取[Provider 访问](references/providers/provider-access.md)及[Provider 合同](references/provider-contract.md)，先复用本地证据，再按可信 Provider 定向补取；访问指南只加载选中的平台说明，不因失败来自 CI 就加载。
 - 定位日志或补齐上下文：读取[日志证据提取](references/failure-evidence-extraction.md)；已知对象优先使用已有文本工具。需要多候选选取、长行限额或结构化记录并选择 Python 工具时，在调用前直接读取[Python 工具指南](references/log-evidence-tool.md)，普通文本取证不加载它。
 - 缺源码或业务语义：[变更上下文与预期行为](references/diagnosis-and-repair.md#变更上下文与预期行为)，日志量不能替代目标行为证据。
-- 依赖声明、解析、获取或制品消费失败：[依赖诊断与修复](references/dependency-diagnosis-and-repair.md)。
+- 依赖声明、解析、获取、制品消费失败，或缺失符号/头文件/接口疑似来自外部或上游依赖版本：[依赖诊断与修复](references/dependency-diagnosis-and-repair.md)。
 - Maven 驱动的 Java 主/测试源码编译失败：[Java/Maven 指南](references/java-maven-compilation.md)。
 - C/C++ 预处理、编译、模板、符号、链接或 ABI 失败：[C/C++ 指南](references/c-cpp-compilation.md)。
 
